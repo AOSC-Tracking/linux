@@ -1285,7 +1285,6 @@ cd321x_register_port(struct tps6598x *tps, struct fwnode_handle *fwnode)
 
 	return 0;
 
-err_unregister_mux:
 	typec_mux_put(cd321x->mux);
 	cd321x->mux = NULL;
 err_unregister_altmodes:
